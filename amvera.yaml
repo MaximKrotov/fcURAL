@@ -1,0 +1,14 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: "18"
+
+build:
+  artifacts:
+    "*": "/"
+
+run:
+  scriptName: index.js
+  persistenceMount: /data
+  containerPort: 3000
